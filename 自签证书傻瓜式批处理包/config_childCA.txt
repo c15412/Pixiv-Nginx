@@ -200,6 +200,16 @@ DNS.0186	 = 	mod.io
 DNS.0187	 = 	*.mod.io
 DNS.0188	 = 	pawchive.pw
 DNS.0189	 = 	*.pawchive.pw
+DNS.0190	 = 	tiktok.com
+DNS.0191	 = 	*.tiktok.com
+DNS.0192	 = 	tiktokv.com
+DNS.0193	 = 	*.tiktokv.com
+DNS.0194	 = 	tiktokcdn.com
+DNS.0195	 = 	*.tiktokcdn.com
+DNS.0196	 = 	*.www.tiktok.com
+DNS.0197	 = 	openstreetmap.org
+DNS.0198	 = 	*.openstreetmap.org
+DNS.0199	 = 	*.dev.openstreetmap.org
 			
 			
 [ v3_req ]			
